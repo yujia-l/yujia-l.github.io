@@ -29,7 +29,7 @@ My current work aim to explore how metamaterial can serve as interfaces that all
 
 Before joining CMU, I got both undergraduate and master's degrees at [Tsinghua University](https://www.tsinghua.edu.cn/en/), with a background in Electrical Engineering and Computer Science (EECS), Mechanical Engineering, and Product Design.
 
-View my [**CV**](https://yujia-l.github.io/pdfs/CV.pdf) (updated: 06/2026).
+View my [**CV**](https://yujia-l.github.io/pdfs/CV.pdf) (updated: 12/2026).
 
 </div>
 <div class="intro-block__image">
